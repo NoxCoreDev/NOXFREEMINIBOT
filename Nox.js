@@ -9,7 +9,7 @@ const {
     jidDecode,
     downloadContentFromMessage,
     getContentType,
-} = require('@whiskeysockets/baileys');
+} = require('@xiven/baileys');
 
 const config = require('./config');
 const { randomImage } = require('./lib/images');
